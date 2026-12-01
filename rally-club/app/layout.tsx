@@ -71,17 +71,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     areaServed: siteConfig.contact.area,
   };
   
-  const structuredData = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: siteConfig.name,
-    url: siteConfig.url,
-    logo: `${siteConfig.url}/images/logo-badge.jpg`,
-    description: siteConfig.description,
-    sameAs: [siteConfig.contact.instagramUrl],
-    areaServed: siteConfig.contact.area,
-  };
-  
   return (
     <html lang="en-GB" className={`${fraunces.variable} ${workSans.variable}`}>
       <body>

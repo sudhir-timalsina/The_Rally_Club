@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title: `${siteConfig.name} — ${siteConfig.tagline}`,
     description: siteConfig.description,
     siteName: siteConfig.name,
-    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: siteConfig.name }],
+    images: [{ url: "/images/og-logo.jpg", width: 1200, height: 630, alt: "The Rally Club logo" }],
   },
   twitter: {
     card: "summary_large_image",

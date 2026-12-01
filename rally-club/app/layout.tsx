@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — ${siteConfig.tagline}`,
     description: siteConfig.description,
-    images: ["/images/og-image.jpg"],
+    images: ["/images/og-logo.jpg"],
   },
   alternates: {
     canonical: "/",

@@ -7,6 +7,7 @@ import { Reveal } from "@/components/reveal";
 import { CategoryIcon } from "@/components/category-icon";
 import { BookingWidget } from "@/components/booking-widget";
 import { getEventBySlug, getEventsByCategory } from "@/lib/data";
+import { ShareEvent } from "@/components/share-event";
 import { EventCard } from "@/components/event-card";
 import { EVENT_CATEGORY_LABELS } from "@/types";
 import { formatEventDate, formatEventTime, formatGBP } from "@/lib/utils";
@@ -168,7 +169,7 @@ export default async function EventDetailPage({
             </Reveal>
 
             <Reveal delay={0.2}>
-              <div className="mt-6">
+              <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 {canBook ? (
                   <a
                     href="#booking-widget"
@@ -187,6 +188,7 @@ export default async function EventDetailPage({
                       : "Booking Closed"}
                   </span>
                 )}
+                {!cancelled && !completed && <ShareEvent title={event.title} />}
               </div>
             </Reveal>
 

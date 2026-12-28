@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/reveal";
 import { ArchImage } from "@/components/arch-image";
+import { CourtLines } from "@/components/court-lines";
 import { cn } from "@/lib/utils";
 
 /**
- * Shared page header: soft blush wash, thin decorative rings, and an
+ * Shared page header: soft blush wash, padel court lines, and an
  * optional arch-shaped photo. Keeps every inner page feeling like part of
  * the same brand.
  */
@@ -30,14 +31,7 @@ export function PageHero({
         className
       )}
     >
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full border border-taupe/25"
-      />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full border border-taupe/20"
-      />
+      <CourtLines className="-right-10 -top-28 h-[34rem] rotate-[24deg] text-taupe/30" />
 
       <div
         className={cn(

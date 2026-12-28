@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 // To change the photo: add the new image to public/images and update this path.
-const FOUNDER_PHOTO = "/images/crop_founder_color_card.jpg";
+const FOUNDER_PHOTO = "/images/founder-holly.jpg";
 
 const PULL_QUOTE =
   "Play. Connect. Belong. That’s not just our strapline — it’s exactly what I wanted the Rally Club to feel like.";

@@ -16,11 +16,18 @@ import { TiltImage } from "@/components/tilt-image";
 import { ParallaxImage } from "@/components/parallax-image";
 import { CourtLines } from "@/components/court-lines";
 import { WaysToRally } from "@/components/ways-to-rally";
+import { NextEvent, spacesLeft } from "@/components/next-event";
+import { FirstRally } from "@/components/first-rally";
 import { getUpcomingEvents } from "@/lib/data";
 import { siteConfig } from "@/lib/site-config";
 
 export default async function HomePage() {
-  const events = await getUpcomingEvents(3);
+  const upcoming = await getUpcomingEvents(6);
+  const nextEvent = upcoming.find(
+    (e) => e.status === "published" && e.booking_open && spacesLeft(e) !== 0
+  );
+  // The spotlight event isn't repeated in the grid below it.
+  const events = upcoming.filter((e) => e.id !== nextEvent?.id).slice(0, 3);
 
   return (
     <>
@@ -82,6 +89,8 @@ export default async function HomePage() {
         <Marquee />
       </section>
 
+      {nextEvent && <NextEvent event={nextEvent} />}
+
       {/* ------------------------------------------------------- WAYS TO RALLY */}
       <section className="relative overflow-hidden">
         <CourtLines className="-left-24 top-10 hidden h-[40rem] -rotate-[18deg] text-taupe/25 lg:block" />
@@ -97,12 +106,13 @@ export default async function HomePage() {
       </section>
 
       {/* ------------------------------------------------------------- EVENTS */}
+      {(events.length > 0 || !nextEvent) && (
       <section className="hairline bg-bone/50">
         <div className="container-edit py-16 sm:py-24">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
             <SectionHeading
               eyebrow="What's on"
-              title="Upcoming events"
+              title={nextEvent ? "More events" : "Upcoming events"}
               description="From padel socials to sunrise pilates — here's what's coming up."
             />
             <Reveal delay={0.1}>
@@ -130,6 +140,9 @@ export default async function HomePage() {
           )}
         </div>
       </section>
+      )}
+
+      <FirstRally />
 
       {/* ---------------------------------------------------------- COMMUNITY */}
       <section className="relative py-16 sm:py-24 overflow-hidden">

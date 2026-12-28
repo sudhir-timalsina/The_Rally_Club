@@ -25,13 +25,17 @@ const CONTACT_CARDS = [
     href: siteConfig.contact.instagramUrl,
     external: true,
   },
-  {
-    icon: MessageCircle,
-    label: "WhatsApp community",
-    value: "Join the Rally Community",
-    href: siteConfig.contact.whatsappUrl,
-    external: true,
-  },
+  ...(siteConfig.contact.whatsappUrl
+    ? [
+        {
+          icon: MessageCircle,
+          label: "WhatsApp community",
+          value: "Join the Rally Community",
+          href: siteConfig.contact.whatsappUrl,
+          external: true,
+        },
+      ]
+    : []),
 ];
 
 export default function ContactPage() {

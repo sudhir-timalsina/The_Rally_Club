@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 // To change the photos: add the new images to public/images and update these paths.
 const STORY_BANNER = "/images/crop_founder_bw_photo_only.jpg";
-const FOUNDER_AVATAR = "/images/crop_founder_color_card.jpg";
+const FOUNDER_AVATAR = "/images/founder-holly.jpg";
 
 const LEAD =
   "I kept coming back to the same thought: why is it so hard to meet new people as an adult?";
@@ -88,7 +88,7 @@ export default function WhyWeStartedPage() {
                     alt={siteConfig.founder.name}
                     fill
                     sizes="56px"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 <div>

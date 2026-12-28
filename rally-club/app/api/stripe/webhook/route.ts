@@ -82,7 +82,6 @@ async function handleCheckoutCompleted(session: Stripe.Checkout.Session) {
     console.info(`[stripe-webhook] Session ${session.id} not yet paid (${session.payment_status}); skipping.`);
     return;
   }
-  }
 
   const metadata = session.metadata || {};
   const eventId = metadata.eventId;

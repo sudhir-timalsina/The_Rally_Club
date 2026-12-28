@@ -16,7 +16,7 @@ import { NextResponse, type NextRequest } from "next/server";
  * To bring the rest of the site back, set this to false (or delete this
  * block) and redeploy. Nothing else needs to change.
  */
-const EVENTS_ONLY_MODE = true;
+const EVENTS_ONLY_MODE = false;
 
 const ALWAYS_ALLOWED_PREFIXES = ["/events", "/admin", "/api", "/legal"];
 

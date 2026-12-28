@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 
-const WORDS = ["Play", "Connect", "Belong", "Move", "Sweat", "Play"];
+const WORDS = ["Play", "Connect", "Belong", "Move", "Sweat"];
 
 export function Marquee({ className }: { className?: string }) {
   const track = [...WORDS, ...WORDS];

@@ -17,8 +17,9 @@ export const siteConfig = {
     email: "holly@therallyclubuk.com",
     instagramHandle: "@therallyclub_uk",
     instagramUrl: "https://instagram.com/therallyclub_uk",
-    // PLACEHOLDER — replace with the real WhatsApp community invite link
-    whatsappUrl: "https://chat.whatsapp.com/PLACEHOLDER-REPLACE-WITH-REAL-INVITE-LINK",
+    // Set NEXT_PUBLIC_WHATSAPP_URL to the community invite link. Until then,
+    // WhatsApp buttons point to the contact page instead.
+    whatsappUrl: process.env.NEXT_PUBLIC_WHATSAPP_URL || "",
     area: "Cheshire and beyond",
   },
   nav: [

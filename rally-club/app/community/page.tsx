@@ -160,7 +160,7 @@ export default async function CommunityPage() {
               in one place.
             </p>
             <div className="mt-9 flex justify-center">
-              <WhatsAppCta variant="inline" />
+              <WhatsAppCta variant="inline" className="!bg-blush !text-chocolate hover:!bg-blush-deep" />
             </div>
           </Reveal>
         </div>

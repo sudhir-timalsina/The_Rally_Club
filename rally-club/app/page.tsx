@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
@@ -14,6 +14,8 @@ import { AnimatedHeadline } from "@/components/animated-headline";
 import { Marquee } from "@/components/marquee";
 import { TiltImage } from "@/components/tilt-image";
 import { ParallaxImage } from "@/components/parallax-image";
+import { CourtLines } from "@/components/court-lines";
+import { WaysToRally } from "@/components/ways-to-rally";
 import { getUpcomingEvents } from "@/lib/data";
 import { siteConfig } from "@/lib/site-config";
 
@@ -27,7 +29,7 @@ export default async function HomePage() {
         <HeroSlideshow />
         <div className="grain-overlay z-[1]" />
 
-        <div className="container-edit relative z-10 pb-16 sm:pb-20 pt-32">
+        <div className="container-edit w-full relative z-10 pb-16 sm:pb-20 pt-32">
           <div className="flex items-center gap-3 mb-7">
             <LogoBadge size={44} />
             <span className="eyebrow text-cream/70">Cheshire &amp; beyond</span>
@@ -80,37 +82,17 @@ export default async function HomePage() {
         <Marquee />
       </section>
 
-      {/* ------------------------------------------------------------ STATEMENT */}
-      <section className="hairline">
-        <div className="container-edit py-16 sm:py-20">
-          <div className="grid lg:grid-cols-12 gap-8">
-            <div className="lg:col-span-4">
-              <Reveal>
-                <p className="eyebrow mb-4">A women&apos;s community</p>
-                <h2 className="text-display-sm">
-                  For a more balanced, brighter life
-                </h2>
-              </Reveal>
-            </div>
-            <div className="lg:col-span-7 lg:col-start-6">
-              <Reveal delay={0.1}>
-                <p className="text-lg leading-relaxed text-chocolate/75 max-w-xl">
-                  Rally brings women together through padel, pilates, walks, coffee
-                  and socials — not as a fitness class, but as a genuine community.
-                  Come alone or bring a friend; either way, you&apos;ll leave having
-                  met someone new.
-                </p>
-                <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm">
-                  {["Play", "Connect", "Belong"].map((word) => (
-                    <span key={word} className="flex items-center gap-2 text-chocolate/70">
-                      <span className="w-1.5 h-1.5 rounded-full bg-taupe" />
-                      {word}
-                    </span>
-                  ))}
-                </div>
-              </Reveal>
-            </div>
-          </div>
+      {/* ------------------------------------------------------- WAYS TO RALLY */}
+      <section className="relative overflow-hidden">
+        <CourtLines className="-left-24 top-10 hidden h-[40rem] -rotate-[18deg] text-taupe/25 lg:block" />
+        <div className="container-edit relative py-16 sm:py-24">
+          <SectionHeading
+            title="For a more balanced, brighter life"
+            description="Rally brings women together through movement, wellness and socials. Come alone or bring a friend, and leave having met someone new."
+            align="center"
+            className="mb-14"
+          />
+          <WaysToRally />
         </div>
       </section>
 
@@ -203,7 +185,7 @@ export default async function HomePage() {
           <Reveal className="lg:col-span-4">
             <div className="relative aspect-[3/4] max-w-[280px] rounded-sm overflow-hidden mx-auto lg:mx-0">
               <Image
-                src="/images/crop_founder_color_card.jpg"
+                src="/images/founder-holly.jpg"
                 alt="Holly Storey, Founder of The Rally Club"
                 fill
                 sizes="280px"
@@ -215,8 +197,8 @@ export default async function HomePage() {
             <Reveal>
               <p className="eyebrow text-cream/50 mb-4">Founder</p>
               <p className="font-display italic text-2xl sm:text-3xl leading-snug max-w-xl">
-                &ldquo;I wanted to build the community I was looking for myself —
-                one where turning up alone felt completely normal.&rdquo;
+                &ldquo;Sometimes you just need something in common, somewhere to go,
+                and a reason to say hello.&rdquo;
               </p>
             </Reveal>
             <Reveal delay={0.1}>

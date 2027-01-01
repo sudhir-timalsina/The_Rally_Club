@@ -198,7 +198,7 @@ export function EventForm({ event }: { event?: RallyEvent }) {
       <div className="border border-line rounded-sm p-5 bg-bone">
         <p className="text-sm font-medium mb-1">Booking</p>
         <p className="text-xs text-chocolate/55 mb-4">
-          Every event now books natively on the Rally site. Free events (£0)
+          Every event now books natively on The Rally Club site. Free events (£0)
           confirm instantly; paid events go through Stripe Checkout.
         </p>
         <label className="flex items-center gap-2.5 text-sm">

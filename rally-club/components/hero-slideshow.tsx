@@ -6,10 +6,10 @@ import { useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 const SLIDES = [
-  "/images/crop_women_walking_padel.jpg",
-  "/images/crop_sunset_women_toast.jpg",
-  "/images/crop_wine_glasses_dinner.jpg",
-  "/images/crop_pilates_studio.jpg",
+  "/images/apres-rally/padel-court.jpg",
+  "/images/apres-rally/class-stretch.jpg",
+  "/images/apres-rally/sofa-chats-bw.jpg",
+  "/images/apres-rally/bauble-ideas.jpg",
 ];
 
 const SLIDE_DURATION = 5200;

@@ -16,23 +16,23 @@ on conflict (slug) do nothing;
 insert into public.faqs (question, answer, category, sort_order, is_published)
 values
   (
-    'Who is Rally for?',
-    'Rally is for any woman who wants to move more, meet new people, and feel part of a community — whatever your fitness level or experience. Many of our members come alone and leave with new friends.',
+    'Who is The Rally Club for?',
+    'The Rally Club is for any woman who wants to move more, meet new people, and feel part of a community — whatever your fitness level or experience. Many of our members come alone and leave with new friends.',
     'general', 1, true
   ),
   (
     'Can I come alone?',
-    'Yes — most of our members do! Coming alone is completely normal at Rally, and it''s genuinely one of the best ways to meet people. You''ll be introduced and looked after from the moment you arrive.',
+    'Yes — most of our members do! Coming alone is completely normal at The Rally Club, and it''s genuinely one of the best ways to meet people. You''ll be introduced and looked after from the moment you arrive.',
     'general', 2, true
   ),
   (
     'Do I need to be fit to join?',
-    'Not at all. Rally events are designed to be welcoming for all fitness levels. Whether you play sport every week or are trying something brand new, you''ll find a pace that works for you.',
+    'Not at all. Events at The Rally Club are designed to be welcoming for all fitness levels. Whether you play sport every week or are trying something brand new, you''ll find a pace that works for you.',
     'events', 3, true
   ),
   (
     'Do I need experience with padel, pilates, or the other activities?',
-    'No experience needed. Our sessions are beginner-friendly, and instructors are on hand to help. Rally is about trying something new in a supportive environment, not performing.',
+    'No experience needed. Our sessions are beginner-friendly, and instructors are on hand to help. The Rally Club is about trying something new in a supportive environment, not performing.',
     'events', 4, true
   ),
   (
@@ -51,7 +51,7 @@ values
     'booking', 7, true
   ),
   (
-    'How do I join the Rally community?',
+    'How do I join The Rally Club community?',
     'Head to the Community page and tap the WhatsApp link to join. It''s where we share event announcements, community chat, and get to know each other between events.',
     'community', 8, true
   )

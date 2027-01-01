@@ -43,7 +43,7 @@ export function AdminSidebar({ userEmail }: { userEmail: string }) {
       <div className="p-6 flex items-center gap-3 border-b border-line">
         <LogoBadge size={36} />
         <div>
-          <p className="font-display text-sm leading-none">Rally Admin</p>
+          <p className="font-display text-sm leading-none">The Rally Club Admin</p>
           <p className="text-[0.68rem] text-chocolate/50 mt-1 truncate max-w-[140px]">{userEmail}</p>
         </div>
       </div>

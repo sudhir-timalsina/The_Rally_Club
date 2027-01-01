@@ -53,7 +53,7 @@ export function PartnerForm() {
         <h3 className="font-display text-xl mb-2">Enquiry sent</h3>
         <p className="text-sm text-chocolate/65 max-w-sm mx-auto">
           Thank you for reaching out — we&apos;ll be in touch soon to talk through
-          collaborating with Rally.
+          collaborating with The Rally Club.
         </p>
       </div>
     );

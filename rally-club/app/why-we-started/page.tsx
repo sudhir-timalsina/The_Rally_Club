@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Why I Started Rally",
+  title: "Why I Started",
   description:
     "Holly Storey on why she started The Rally Club — a women’s community for meeting new people through the things you genuinely enjoy.",
 };
@@ -29,7 +29,7 @@ const STORY: string[] = [
   "I thought, what if I brought all of those things together under one roof?",
   "Different activities, different interests and different experiences — but all designed to give women a natural reason to meet. You might come for Padel, Pilates, a creative workshop, a wellness event or a social, but the common thread is that you’re surrounded by women who are there for the same reason.",
   "I didn’t want to create another gym or another fitness class. I wanted to create somewhere where the shared interest opens the door, and friendship is what happens next.",
-  "So that’s Rally.",
+  "So that’s The Rally Club.",
   "It started with Padel, but it’s grown into so much more — Pilates, wellness, socials, creative workshops, food, drinks and experiences, all bringing women together through things they genuinely enjoy.",
   "Play. Connect. Belong.",
   "Because I know from my own experience that making friends as an adult doesn’t have to be awkward. Sometimes you just need something in common, somewhere to go, and a reason to say hello.",
@@ -41,7 +41,7 @@ export default function WhyWeStartedPage() {
       <section className="pt-14 pb-10 sm:pt-20">
         <div className="container-edit">
           <Reveal>
-            <h1 className="text-display-lg max-w-2xl">Why I started Rally</h1>
+            <h1 className="text-display-lg max-w-2xl">Why I started The Rally Club</h1>
           </Reveal>
         </div>
       </section>

@@ -48,7 +48,7 @@ export function Footer() {
           </div>
 
           <FooterCol title="Explore" links={siteConfig.footerLinks.explore} />
-          <FooterCol title="Rally" links={siteConfig.footerLinks.company} />
+          <FooterCol title="The Rally Club" links={siteConfig.footerLinks.company} />
           <FooterCol title="Legal" links={siteConfig.footerLinks.legal} />
         </div>
 

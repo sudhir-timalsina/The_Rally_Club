@@ -24,21 +24,21 @@ export const metadata: Metadata = {
 const FALLBACK_FAQS = [
   {
     id: "f1",
-    question: "Who is Rally for?",
+    question: "Who is The Rally Club for?",
     answer:
-      "Rally is for any woman who wants to move more, meet new people, and feel part of a community — whatever your fitness level or experience.",
+      "The Rally Club is for any woman who wants to move more, meet new people, and feel part of a community — whatever your fitness level or experience.",
   },
   {
     id: "f2",
     question: "Can I come alone?",
     answer:
-      "Yes — most of our members do! Coming alone is completely normal at Rally, and it's genuinely one of the best ways to meet people.",
+      "Yes — most of our members do! Coming alone is completely normal at The Rally Club, and it's genuinely one of the best ways to meet people.",
   },
   {
     id: "f3",
     question: "Do I need to be fit to join?",
     answer:
-      "Not at all. Rally events are designed to be welcoming for all fitness levels, whatever pace works for you.",
+      "Not at all. Events at The Rally Club are designed to be welcoming for all fitness levels, whatever pace works for you.",
   },
   {
     id: "f4",
@@ -96,10 +96,10 @@ export default async function FaqPage() {
       <PageHero
         eyebrow="FAQ"
         title="Questions, answered"
-        description="Everything you might want to know before your first Rally — from coming alone to how booking works."
+        description="Everything you might want to know before your first visit to The Rally Club — from coming alone to how booking works."
         image={{
-          src: "/images/crop_women_coffee_table.jpg",
-          alt: "Rally Club members chatting over coffee",
+          src: "/images/apres-rally/catching-up.jpg",
+          alt: "Members of The Rally Club catching up over a drink",
         }}
       />
 

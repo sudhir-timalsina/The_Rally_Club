@@ -15,7 +15,7 @@ export default function TermsPage() {
     <LegalLayout title="Terms & Conditions" updated="29 September 2026">
       <p>
         These Terms &amp; Conditions apply to your use of The Rally Club website
-        and to any booking you make for a Rally Club event. By using the
+        and to any booking you make for an event run by The Rally Club. By using the
         website or booking an event, you agree to these terms. If you do not
         agree, please do not book.
       </p>

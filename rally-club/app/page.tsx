@@ -68,7 +68,7 @@ export default async function HomePage() {
                 size="lg"
                 className="!border-cream/50 !text-cream hover:!bg-cream hover:!text-chocolate"
               >
-                <Link href="/about">What is Rally?</Link>
+                <Link href="/about">What is The Rally Club?</Link>
               </Button>
             </div>
           </Reveal>
@@ -97,7 +97,7 @@ export default async function HomePage() {
         <div className="container-edit relative py-16 sm:py-24">
           <SectionHeading
             title="For a more balanced, brighter life"
-            description="Rally brings women together through movement, wellness and socials. Come alone or bring a friend, and leave having met someone new."
+            description="The Rally Club brings women together through movement, wellness and socials. Come alone or bring a friend, and leave having met someone new."
             align="center"
             className="mb-14"
           />
@@ -149,8 +149,8 @@ export default async function HomePage() {
         <div className="container-edit grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <Reveal className="order-2 lg:order-1">
             <TiltImage
-              src="/images/crop_sunset_women_toast.jpg"
-              alt="Rally Club members toasting together at sunset"
+              src="/images/apres-rally/window-chats.jpg"
+              alt="Women chatting on the sofas at The Rally Club"
               className="aspect-[5/6]"
             />
           </Reveal>
@@ -222,7 +222,7 @@ export default async function HomePage() {
                 href="/why-we-started"
                 className="inline-flex items-center gap-2 mt-6 text-sm link-underline pb-1"
               >
-                Why I started Rally <ArrowRight size={14} />
+                Why I started The Rally Club <ArrowRight size={14} />
               </Link>
             </Reveal>
           </div>
@@ -247,7 +247,7 @@ export default async function HomePage() {
       {/* -------------------------------------------------------- COLLABORATE */}
       <section className="hairline relative overflow-hidden">
         <ParallaxImage
-          src="/images/crop_coffee_plant_flatlay.jpg"
+          src="/images/apres-rally/grazing-table.jpg"
           alt=""
           className="absolute inset-0 opacity-[0.14]"
         />
@@ -255,7 +255,7 @@ export default async function HomePage() {
           <Reveal>
             <p className="eyebrow mb-4">For businesses</p>
             <h2 className="text-display-sm max-w-md">
-              Partner with Rally
+              Partner with The Rally Club
             </h2>
             <p className="mt-5 text-chocolate/70 max-w-md leading-relaxed">
               We collaborate with instructors, venues, wellness and lifestyle

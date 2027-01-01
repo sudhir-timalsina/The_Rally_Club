@@ -22,8 +22,9 @@ export default async function EventsPage() {
   return (
     <>
       <PageHero
-        title="Rally Club Events"
+        title="The Rally Club Events"
         description="Move, meet, have fun. Explore our upcoming events and find something you’d love to be part of."
+        image={{ src: "/images/apres-rally/padel-court.jpg", alt: "The indoor padel courts" }}
       />
 
       <section className="hairline py-16 sm:py-20">

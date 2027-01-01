@@ -3,12 +3,12 @@ import { Instagram } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
 const GRID_IMAGES = [
-  "/images/crop_women_walking_padel.jpg",
-  "/images/crop_wine_glasses_dinner.jpg",
-  "/images/crop_sunset_women_toast.jpg",
-  "/images/crop_pilates_studio.jpg",
-  "/images/crop_women_coffee_table.jpg",
-  "/images/crop_padel_racket_flatlay.jpg",
+  "/images/apres-rally/cheers.jpg",
+  "/images/apres-rally/rackets-bw.jpg",
+  "/images/apres-rally/mince-pies.jpg",
+  "/images/apres-rally/mat-chats.jpg",
+  "/images/apres-rally/welcome-arch.jpg",
+  "/images/apres-rally/treat-jars.jpg",
 ];
 
 export function InstagramGrid() {

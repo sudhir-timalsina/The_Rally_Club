@@ -7,22 +7,22 @@ const WAYS = [
   {
     title: "Padel",
     body: "Active without feeling like a workout. Turn up solo and you already have something in common.",
-    src: "/images/crop_women_walking_padel.jpg",
-    alt: "Two women walking onto a padel court",
+    src: "/images/apres-rally/racket-basket.jpg",
+    alt: "Padel rackets and a basket of balls beside the court",
     tone: "blush" as const,
   },
   {
     title: "Pilates and wellness",
     body: "Slow down, stretch out and try something new alongside women doing the same.",
-    src: "/images/crop_pilates_studio.jpg",
-    alt: "A bright pilates studio",
+    src: "/images/apres-rally/mat-stretch-bw.jpg",
+    alt: "An instructor stretching on a mat",
     tone: "beige" as const,
   },
   {
     title: "Socials and workshops",
     body: "Coffee, food, drinks and creative afternoons, where friendship is what happens next.",
-    src: "/images/crop_women_coffee_table.jpg",
-    alt: "Women chatting over coffee",
+    src: "/images/apres-rally/toast-laughing.jpg",
+    alt: "Two women laughing and raising a toast",
     tone: "blush" as const,
   },
 ];

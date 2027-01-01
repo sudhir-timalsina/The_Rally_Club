@@ -35,7 +35,7 @@ export function WhatsAppCta({
     >
       <CourtLines className="-right-6 -top-24 h-[26rem] rotate-[24deg] text-cream/10" />
       <div className="relative text-center sm:text-left">
-        <p className="eyebrow text-cream/55 mb-3">Rally Community</p>
+        <p className="eyebrow text-cream/55 mb-3">The Rally Club community</p>
         <h3 className="font-display text-2xl sm:text-3xl max-w-md">
           Come alone. Leave with people.
         </h3>

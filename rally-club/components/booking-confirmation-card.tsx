@@ -29,7 +29,7 @@ export function BookingConfirmationCard({ booking }: { booking: PublicBooking })
 
   const calUrl = googleCalendarUrl({
     title: booking.event_title,
-    description: `Your Rally Club booking (${booking.booking_reference}) at ${booking.location_name}.`,
+    description: `Your booking with The Rally Club (${booking.booking_reference}) at ${booking.location_name}.`,
     location: `${booking.location_name}, ${booking.location_area}`,
     date: booking.event_date,
     startTime: booking.start_time,

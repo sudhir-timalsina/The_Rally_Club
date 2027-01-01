@@ -32,8 +32,8 @@ export const siteConfig = {
   ],
   footerLinks: {
     explore: [
-      { label: "About Rally", href: "/about" },
-      { label: "Why I Started Rally", href: "/why-we-started" },
+      { label: "About The Rally Club", href: "/about" },
+      { label: "Why I Started The Rally Club", href: "/why-we-started" },
       { label: "Meet the Founder", href: "/founder" },
       { label: "Events", href: "/events" },
       { label: "Community", href: "/community" },

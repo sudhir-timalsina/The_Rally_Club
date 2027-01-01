@@ -30,7 +30,7 @@ const CONTACT_CARDS = [
         {
           icon: MessageCircle,
           label: "WhatsApp community",
-          value: "Join the Rally Community",
+          value: "Join The Rally Club community",
           href: siteConfig.contact.whatsappUrl,
           external: true,
         },
@@ -45,6 +45,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Say hello"
         description="Questions about an event, the community, or anything else — we’d love to hear from you."
+        image={{ src: "/images/apres-rally/cheers.jpg", alt: "Two glasses raised at an event by The Rally Club" }}
       />
 
       <section className="pb-20 sm:pb-28">

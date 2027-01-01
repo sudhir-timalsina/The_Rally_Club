@@ -8,30 +8,30 @@ import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Partner with Rally",
+  title: "Partner with Us",
   description:
     "Collaborate with The Rally Club — for instructors, venues, wellness and lifestyle brands, cafés and event partners across Cheshire.",
 };
 
 const PARTNER_TYPES = [
   { icon: Dumbbell, label: "Instructors", body: "Pilates, fitness and movement instructors looking to reach our community." },
-  { icon: Building2, label: "Venues", body: "Padel courts, studios and spaces that fit the Rally atmosphere." },
+  { icon: Building2, label: "Venues", body: "Padel courts, studios and spaces that fit the atmosphere of The Rally Club." },
   { icon: Sparkles, label: "Wellness brands", body: "Brands aligned with movement, recovery and wellbeing." },
   { icon: ShoppingBag, label: "Lifestyle brands", body: "Fashion and lifestyle brands who want to reach engaged, active women." },
-  { icon: Coffee, label: "Cafés & restaurants", body: "Venues for the coffee, brunch and social side of Rally." },
-  { icon: PartyPopper, label: "Event partners", body: "Brands wanting to co-host or sponsor a Rally event." },
+  { icon: Coffee, label: "Cafés & restaurants", body: "Venues for the coffee, brunch and social side of The Rally Club." },
+  { icon: PartyPopper, label: "Event partners", body: "Brands wanting to co-host or sponsor an event by The Rally Club." },
 ];
 
 export default function PartnersPage() {
   return (
     <>
       <PageHero
-        eyebrow="Partner with Rally"
+        eyebrow="Partner with The Rally Club"
         title="Let’s build something together"
-        description="Rally works with instructors, venues, and brands who share our values — movement, community, and a genuinely warm experience for women. If that’s you, we’d love to talk."
+        description="The Rally Club works with instructors, venues, and brands who share our values — movement, community, and a genuinely warm experience for women. If that’s you, we’d love to talk."
         image={{
-          src: "/images/crop_coffee_plant_flatlay.jpg",
-          alt: "Rally Club branded notebook and coffee flatlay",
+          src: "/images/apres-rally/grazing-table.jpg",
+          alt: "A grazing table at an event by The Rally Club",
         }}
       >
         <Button asChild size="lg">

@@ -10,9 +10,9 @@ import { Button } from "@/components/ui/button";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
 
 export const metadata: Metadata = {
-  title: "About Rally",
+  title: "About Us",
   description:
-    "The Rally Club is a women's community for padel, pilates, wellness and social experiences in Cheshire. Discover what makes Rally different.",
+    "The Rally Club is a women's community for padel, pilates, wellness and social experiences in Cheshire. Discover what makes The Rally Club different.",
 };
 
 const DIFFERENTIATORS = [
@@ -34,17 +34,17 @@ const DIFFERENTIATORS = [
   {
     icon: Smile,
     title: "No pressure, any level",
-    body: "Whether you’re a total beginner or a seasoned player, Rally meets you where you are.",
+    body: "Whether you’re a total beginner or a seasoned player, The Rally Club meets you where you are.",
   },
   {
     icon: MapPin,
     title: "Local, not corporate",
-    body: "Rally is rooted in Cheshire, run by women who know the venues, the instructors, and the community personally.",
+    body: "The Rally Club is rooted in Cheshire, run by women who know the venues, the instructors, and the community personally.",
   },
   {
     icon: MessageCircle,
     title: "More than an event",
-    body: "The WhatsApp community, the follow-ups, the friendships — Rally continues well beyond each event.",
+    body: "The WhatsApp community, the follow-ups, the friendships — The Rally Club continues well beyond each event.",
   },
 ];
 
@@ -52,12 +52,12 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About Rally"
+        eyebrow="About The Rally Club"
         title="A women’s community for a more balanced, brighter life"
         description="The Rally Club began with a simple idea: movement is better shared. We bring women together through padel, pilates, wellness and social experiences — built for connection first, fitness second."
         image={{
-          src: "/images/crop_women_walking_padel.jpg",
-          alt: "Rally Club members walking together onto the court",
+          src: "/images/apres-rally/barre-class.jpg",
+          alt: "Members of The Rally Club in a class beside the padel courts",
         }}
       >
         <Button asChild size="lg">
@@ -85,12 +85,12 @@ export default function AboutPage() {
               <div className="max-w-xl space-y-6 leading-relaxed text-chocolate/75">
                 <p>
                   Most fitness communities stop at the workout. Most social groups never move at
-                  all. Rally exists in between — a place where a padel match or a pilates class is
+                  all. The Rally Club exists in between — a place where a padel match or a pilates class is
                   really just the reason to get a group of women in the same room.
                 </p>
                 <p>
                   What happens after — the coffee, the conversation, the new friendship — is the
-                  actual point. That’s what keeps our members coming back, and what makes Rally
+                  actual point. That’s what keeps our members coming back, and what makes The Rally Club
                   feel less like a timetable of classes and more like a community you belong to.
                 </p>
               </div>
@@ -141,12 +141,12 @@ export default function AboutPage() {
       <section className="py-16 sm:py-24">
         <div className="container-edit grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <Reveal>
-            <p className="eyebrow mb-4">Who Rally is for</p>
+            <p className="eyebrow mb-4">Who The Rally Club is for</p>
             <h2 className="max-w-md text-display-md">
               Every woman is welcome — whatever your starting point
             </h2>
             <p className="mt-6 max-w-md leading-relaxed text-chocolate/70">
-              Rally is for the woman who just moved to the area and doesn’t know anyone yet. For the
+              The Rally Club is for the woman who just moved to the area and doesn’t know anyone yet. For the
               friend group looking for a new way to spend a Sunday. For anyone who has been meaning
               to try padel, or pilates, or simply meet more people. You don’t need experience, a
               certain fitness level, or someone to come with — you just need to show up.
@@ -161,8 +161,8 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={0.1}>
             <ArchImage
-              src="/images/crop_pilates_studio.jpg"
-              alt="A bright, plant-filled pilates studio used for Rally Club classes"
+              src="/images/apres-rally/instructor.jpg"
+              alt="An instructor leading a class at The Rally Club"
               tone="beige"
             />
           </Reveal>

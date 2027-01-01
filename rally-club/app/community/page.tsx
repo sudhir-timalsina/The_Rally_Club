@@ -5,14 +5,15 @@ import { SectionHeading } from "@/components/section-heading";
 import { PageHero } from "@/components/page-hero";
 import { ArchImage } from "@/components/arch-image";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
-import { InstagramGrid } from "@/components/instagram-grid";
+import { PhotoCollage } from "@/components/photo-collage";
+import { siteConfig } from "@/lib/site-config";
 import { ReviewsStrip } from "@/components/reviews-strip";
 import { getPublishedReviews } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "The Rally Community",
+  title: "The Rally Club Community",
   description:
-    "Join the Rally Club WhatsApp community — women's movement, wellness and social events in Cheshire. Come alone, leave with people.",
+    "Join The Rally Club WhatsApp community — women's movement, wellness and social events in Cheshire. Come alone, leave with people.",
 };
 
 const PILLARS = [
@@ -24,12 +25,12 @@ const PILLARS = [
   {
     icon: Sparkles,
     title: "Try something new",
-    body: "From your first padel session to a sunrise pilates class, Rally is where you say yes to something outside your routine.",
+    body: "From your first padel session to a sunrise pilates class, The Rally Club is where you say yes to something outside your routine.",
   },
   {
     icon: HeartHandshake,
     title: "Support each other",
-    body: "Rally members cheer each other on — in the WhatsApp group and in person. It’s a community that shows up for one another.",
+    body: "Members of The Rally Club cheer each other on — in the WhatsApp group and in person. It’s a community that shows up for one another.",
   },
 ];
 
@@ -54,7 +55,7 @@ export default async function CommunityPage() {
   return (
     <>
       <PageHero
-        eyebrow="The Rally Community"
+        eyebrow="The Rally Club Community"
         title={
           <>
             Come alone.
@@ -62,10 +63,10 @@ export default async function CommunityPage() {
             Leave with people.
           </>
         }
-        description="Rally is more than a series of events — it’s a community that carries on between them. The WhatsApp group is where it all begins."
+        description="The Rally Club is more than a series of events — it’s a community that carries on between them. The WhatsApp group is where it all begins."
         image={{
-          src: "/images/crop_wine_glasses_dinner.jpg",
-          alt: "Rally Club members enjoying a social together",
+          src: "/images/apres-rally/toast-laughing.jpg",
+          alt: "Two women laughing and raising a toast",
         }}
       >
         <WhatsAppCta variant="inline" />
@@ -98,7 +99,7 @@ export default async function CommunityPage() {
       {/* HOW IT WORKS */}
       <section className="py-16 sm:py-24">
         <div className="container-edit">
-          <SectionHeading eyebrow="Getting started" title="Three easy steps to your first Rally" className="mb-14" />
+          <SectionHeading eyebrow="Getting started" title="Three easy steps to your first visit" className="mb-14" />
           <div className="grid gap-10 md:grid-cols-3 md:gap-8">
             {STEPS.map((step, i) => (
               <Reveal key={step.title} delay={i * 0.1}>
@@ -121,8 +122,8 @@ export default async function CommunityPage() {
         <div className="container-edit grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-2 lg:gap-20">
           <Reveal className="order-2 lg:order-1">
             <ArchImage
-              src="/images/crop_candle_tennis_ball.jpg"
-              alt="Rally Club branded towel and tennis ball"
+              src="/images/apres-rally/mat-chats.jpg"
+              alt="Two women chatting before a class"
               tone="beige"
             />
           </Reveal>
@@ -133,7 +134,7 @@ export default async function CommunityPage() {
               <p className="mt-6 max-w-md leading-relaxed text-chocolate/70">
                 Come alone or come with friends. Meet new people, try something new, and be part of
                 a community that moves together. We’ll make sure you’re introduced from the moment
-                you arrive — nobody stands alone at a Rally event.
+                you arrive — nobody stands alone at The Rally Club.
               </p>
             </Reveal>
           </div>
@@ -143,7 +144,7 @@ export default async function CommunityPage() {
       {reviews.length > 0 && (
         <section className="hairline">
           <div className="container-edit py-16 sm:py-24">
-            <SectionHeading eyebrow="From our members" title="What Rally members say" className="mb-12" />
+            <SectionHeading eyebrow="From our members" title="What members of The Rally Club say" className="mb-12" />
             <ReviewsStrip reviews={reviews} />
           </div>
         </section>
@@ -154,7 +155,7 @@ export default async function CommunityPage() {
         <div className="container-edit flex flex-col items-center py-16 text-center sm:py-24">
           <Reveal>
             <MessageCircle size={28} className="mx-auto mb-6 text-blush-deep" strokeWidth={1.5} />
-            <h2 className="mx-auto max-w-lg text-display-md">Join the Rally Community</h2>
+            <h2 className="mx-auto max-w-lg text-display-md">Join The Rally Club community</h2>
             <p className="mx-auto mt-5 max-w-sm text-cream/70">
               One WhatsApp group. Every event announcement, community chat, and a warm welcome, all
               in one place.
@@ -168,15 +169,18 @@ export default async function CommunityPage() {
 
       <section className="py-16 sm:py-24">
         <div className="container-edit">
-          <SectionHeading
-            eyebrow="@therallyclub_uk"
-            title="See the community in action"
-            align="center"
-            className="mb-12"
-          />
-          <Reveal>
-            <InstagramGrid />
-          </Reveal>
+          <SectionHeading title="See the community in action" align="center" className="mb-12" />
+          <PhotoCollage />
+          <p className="mt-10 text-center">
+            <a
+              href={siteConfig.contact.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline text-sm font-medium"
+            >
+              More on Instagram
+            </a>
+          </p>
         </div>
       </section>
     </>
